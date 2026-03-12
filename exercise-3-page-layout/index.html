@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Layout</title>
+    <style>
+        body {
+            background-color: lightgrey;
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            align-items: center;
+        }
+
+        .totalwidth {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 62px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            justify-content: center;
+            margin-top: -15px;
+            padding: 0;
+            gap: 50px;
+            display: flex;
+        }
+
+        .text {
+            font-size: 15px;
+            letter-spacing: 0.5px;
+            text-align: left;
+        }
+
+        .part1 {
+            margin-top: -40px;
+            margin-left: 160px;
+        }
+
+        .img1 {
+            float: right;
+            margin-right: 170px;
+            margin-bottom: -15px;
+            margin-top: -10px;
+            width: 32%;
+            height: 275px;
+            padding: 15px;
+            filter: drop-shadow(-1px 5px 5px grey);
+        }
+
+        .all {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            max-width: 700px;
+            margin: auto;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .all img,
+        .all video {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .video {
+            grid-column: 1 / span 2;
+        }
+
+        .img4 {
+            grid-column: 2 / span 2;
+        }
+
+        .img5 {
+            grid-column: 1 / span 2;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>J's Gallery</h1>
+    <nav>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Gallery.html">Gallery</a></li>
+        </ul>
+    </nav>
+    <main class="totalwidth">
+        <section>
+            <div class="part1">
+                <img class="img1" src="COW.jpg" alt="">
+                <p class="text">Lorem ipsum odor amet, consectetuer adipiscing elit.<br> Praesent mollis adipiscing per
+                    id
+                    libero libero. Tempus <br> pretium netus molestie scelerisque facilisis tristique <br> volutpat
+                    ultricies. Nostra ligula ac pulvinar rutrum non <br> rhoncus mauris facilisi. Quisque maximus
+                    commodo
+                    <br> sollicitudin, montes congue imperdiet. Est malesuada <br> vivamus vestibulum ante aenean class.
+                    Per
+                    integer <br> aptent ullamcorper sagittis posuere dignissim morbi <br>
+                    scelerisque. Fringilla primis sagittis lorem erat integer; <br> vulputate nullam. Porta purus
+                    habitant
+                    id fermentum <br> nec ex, proin mauris sem.
+                </p>
+                <p class="text">Lectus ultrices nibh lobortis tempus facilisis sit <br> conubia taciti. Non torquent
+                    amet
+                    nibh elit ante <br> fermentum praesent cras. Et suspendisse egestas eros <br> erat aptent
+                    sollicitudin.
+                    Nulla tortor purus posuere <br> auctor himenaeos malesuada. Turpis phasellus enim <br> venenatis
+                    aliquam
+                    pellentesque senectus, id ultrices. Praesent tellus consequat phasellus cubilia mattis <br> mauris
+                    natoque litora. Fringilla cursus montes inceptos nec venenatis platea.
+                </p>
+            </div>
+        </section>
+
+        <div class="all">
+            <video controls class="video">
+                <source src="video.mp4" type="video/mp4">
+            </video>
+            <img class="img2" src="img4598.jpg" alt="">
+
+            <img class="img3" src="img4532.jpg" alt="">
+            <img class="img4" src="photo_2018_02_01.jpg" alt="">
+
+            <img class="img5" src="photo_2018_02_31.jpg" alt="">
+            <img class="img6" src="johns car jpg.jpg" alt="">
+        </div>
+    </main>
+</body>
+
+</html>

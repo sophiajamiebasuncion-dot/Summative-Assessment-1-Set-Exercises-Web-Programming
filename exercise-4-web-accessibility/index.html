@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Accessibility</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: rgb(232, 107, 195);
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        p {
+            background-color: rgb(232, 227, 220);
+            color: rgb(113, 212, 221);
+            text-align: justify;
+            font-weight: bold;
+            font-size: 16.5px;
+            padding: 5px;
+            margin: 0;
+            width: 100%;
+        }
+
+        button {
+            font-size: 10px;
+            margin-top: 5px;
+            align-self: flex-start;
+        }
+
+        .main {
+            width: 350px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .divider {
+            display: block;
+            align-items: center;
+        }
+
+        .shopping {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 10px;
+        }
+
+        .first,
+        .second,
+        .third,
+        .fourth {
+            margin-bottom: 30px;
+            width: 100%;
+        }
+
+        .first img {
+            margin-top: -8px;
+        }
+
+        .second img,
+        .third img,
+        .fourth img {
+            width: 100%;
+            display: block;
+            margin-top: -28px;
+            margin-bottom: 5px;
+        }
+
+        footer {
+            text-align: left;
+            font-size: 18px;
+            margin: 0;
+            padding: 0;
+            margin-top: -45px;
+            margin-left: -155px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="divider">
+            <img src="TheDivider.png" alt="" width="350px">
+        </div>
+
+        <div class="shopping">
+            <img src="shopping.svg" alt="" width="30px">
+        </div>
+
+        <div class="first">
+            <img src="OceanPhoto.jpg" alt="" width="350px">
+            <p>This was from a fabulous trip to the cost of Greenland with my family. The water was lovely- but very
+                cold!
+            </p>
+            <button>Add to basket</button>
+        </div>
+
+        <div class="second">
+            <img src="BridgePhoto.jpg" alt="" width="350px">
+            <p>A picture of the Golden Gate Bridge. New York! New York!</p>
+            <button>Add to basket</button>
+        </div>
+
+        <div class="third">
+            <img src="ValleyPhoto.jpg" alt="" width="350px">
+            <p>Another great photo from Greenland. It's a river valley where a glacier used to be.</p>
+            <button>Add to basket</button>
+        </div>
+
+        <div class="fourth">
+            <img src="WaterfallPhoto.jpg" alt="" width="350px">
+            <p>The waterfall made such a lovely sound. I could have fallen asleep!</p>
+            <button>Add to basket</button>
+        </div>
+
+        <footer>
+            <h3>Copyright The Wondering Photographer 2018.
+                <nav>
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="Blog">Blog</a></li>
+                        <li><a href="About Me">About Me</a></li>
+                    </ul>
+                </nav>
+            </h3>
+        </footer>
+    </div>
+</body>
+
+</html>
